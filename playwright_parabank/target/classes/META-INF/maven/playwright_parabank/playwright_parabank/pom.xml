@@ -3,6 +3,12 @@
   <groupId>playwright_parabank</groupId>
   <artifactId>playwright_parabank</artifactId>
   <version>0.0.1-SNAPSHOT</version>
+  
+  <properties>
+	  <maven.compiler.source>17</maven.compiler.source>
+	  <maven.compiler.target>17</maven.compiler.target>
+  </properties>
+  
   <dependencies>
   <!-- https://mvnrepository.com/artifact/com.microsoft.playwright/playwright -->
 <dependency>
@@ -31,12 +37,11 @@
     <version>7.11.0</version>
     <scope>test</scope>
 </dependency>
-
-<!-- https://mvnrepository.com/artifact/io.qameta.allure/allure-cucumber-jvm -->
 <dependency>
-    <groupId>io.qameta.allure</groupId>
-    <artifactId>allure-cucumber-jvm</artifactId>
-    <version>2.20.1</version>
+  <groupId>io.qameta.allure</groupId>
+  <artifactId>allure-cucumber7-jvm</artifactId>
+  <version>2.30.0</version>
+  <scope>test</scope>
 </dependency>
 
 </dependencies>
